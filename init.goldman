@@ -1,0 +1,2 @@
+cd src-tp-real/test_db
+sudo mysql < employees.sql
