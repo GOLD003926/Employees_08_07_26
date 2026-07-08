@@ -1,2 +1,5 @@
 cd src-tp-real/test_db
 sudo mysql < employees.sql
+
+ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'root';
+FLUSH PRIVILEGES;

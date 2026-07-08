@@ -15,7 +15,7 @@
     <p><a href="emp_form.php">➕ Ajouter un employé</a></p>
  <table border="1">
     <tr>
-        <th>Department Number</th>
+        <th>Department Number</th>  
         <th>Department Name</th>
         <th>Manager actuel</th>
         <th>Nombre d'employés</th>
